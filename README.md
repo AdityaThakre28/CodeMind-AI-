@@ -1,6 +1,6 @@
 # CodeMind AI
 
-Codebase intelligence and engineering assistant grounded in indexed repository source code with verifiable file and line-range citations.
+A AI codebase intelligence. Codebase intelligence and engineering assistant grounded in indexed repository source code with verifiable file and line-range citations.
 
 ## Repository Structure
 
